@@ -5,6 +5,7 @@
 ![visitors](https://visitor-badge.glitch.me/badge?page_id=AIGC-Audio.AudioGPT)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-blue)](https://huggingface.co/spaces/AIGC-Audio/AudioGPT)
 
+English | [简体中文](README_CN.md)
 
 We provide our implementation and pretrained models as open source in this repository.
 
